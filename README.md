@@ -1,15 +1,13 @@
 Hi 👋 My name is Artem Kolomeets
 ================================
 
-I'm Python backend developer (i hope)
+I'm backend developer (i hope)
 -------------------------------------
 [![Gmail Badge](https://img.shields.io/badge/-artomkolomeec2004@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:artomkolomeec2004@gmail.com)](mailto:artomkolomeec2004@gmail.com)
 [![Telegram Badge](https://img.shields.io/badge/-tema05k-blue?style=social&logo=telegram&link=https://t.me/tema05k)](https://t.me/tema05k)
 
 * 🌍 I'm based in Omsk, Russia
 * 💼 I'm study at the Department of Computer Science and Engineering at OmSTU
-* 🐍  In love with Python
-* 🧠  I'm learning Django REST framework and FastAPI
 * 🤝 I'm open to collaborating on interesting projects
  
 ### Skills
