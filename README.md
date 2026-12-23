@@ -14,8 +14,3 @@ My experience also includes PostgreSQL, Redis, Kafka, Docker, Kubernetes, Helm, 
 
 Contact: [Telegram](https://t.me/tema05k)
 
-<a href="http://www.github.com/Veng0rd"><img src="https://github-readme-stats.vercel.app/api?username=Veng0rd&show_icons=true&hide=&count_private=true&title_color=a855f7&text_color=ffffff&icon_color=a855f7&bg_color=171717&hide_border=true&show_icons=true" alt="Veng0rd's GitHub stats" /></a>
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"><a href="https://github.com/Veng0rd/Shop-DRF-React" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Veng0rd&repo=Shop-DRF-React&title_color=a855f7&text_color=ffffff&icon_color=a855f7&bg_color=171717&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
